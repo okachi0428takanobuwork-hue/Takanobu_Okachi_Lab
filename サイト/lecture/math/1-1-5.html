@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1.1.5. 多項式の加減｜Lecture｜Takanobu Okachi Research Hub</title>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+  <header class="sub-header">
+    <button class="menu-btn" id="menuBtn" aria-label="メニューを開く">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="sub-header-title">
+      <a href="../../index.html">Takanobu Okachi Research Hub</a>
+    </div>
+    <nav class="drawer-menu" id="drawerMenu">
+      <a href="../../index.html">Home</a>
+      <a href="../../laboratory.html">Laboratory</a>
+      <a href="../../highschool/index.html">High School</a>
+      <a href="../../lecture/index.html">Lecture</a>
+      <a href="../../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title-bar">1.1.5. 多項式の加減</h1>
+    <div class="article-body">
+
+<p>加減とは、<strong>加法</strong>（足し算）、<strong>減法</strong>（引き算）のことであり、同類項をまとめて、$A$、$B$ の和と差の計算ができる。</p>
+
+<p>(I) $A+B$：$A$ と $B$ の項をすべて足して、同類項をまとめる。<br>
+(II) $A-B$：$A+(-B)$ と考え、$B$ の各項の符号を変えたものを $A$ に足して、同類項をまとめる。</p>
+
+<p>ex）：$A=ax+c,\; B=bx^2+dx+e \quad (a,b,c,d,e \in \mathbb{R})$ とすると、</p>
+<p class="formula">
+  (i) $A+B = (ax+c)+(bx^2+dx+e)$ $\leftarrow$ 括弧を外す。<br>
+  $= ax+c+bx^2+dx+e$ $\leftarrow$ 文字が同じもの（同類項）で整理する。<br>
+  $= bx^2+(a+d)x+c+e$
+</p>
+<p class="formula">
+  (ii) $A-B = (ax+c)-(bx^2+dx+e)$ $\leftarrow$ 括弧を外し、符号を変える（マイナスにする）。<br>
+  $= ax+c \underline{-bx^2-dx-e}$ $\leftarrow$ 文字が同じもの（同類項）で整理する。<br>
+  $= -bx^2+(a-d)x+c-e$
+</p>
+
+<div class="point-box">
+  <div class="point-box-title">Point</div>
+  <p><strong>・加法（足し算）</strong><br>
+  $(ax+c)+(bx^2+dx+e)$<br>
+  $= ax+c+bx^2+dx+e \quad \leftarrow$ <span class="maru">1</span> 括弧を外す。<br>
+  $= bx^2+(a+d)x+c+e \quad \leftarrow$ <span class="maru">2</span> 同じ文字を整理（同類項をまとめる）。</p>
+  <p style="margin-bottom:0;"><strong>・減法（引き算）</strong><br>
+  $(ax+c)-(bx^2+dx+e)$<br>
+  $= ax+c \underline{-bx^2-dx-e} \quad \leftarrow$ <span class="maru">1</span> 括弧を外し、符号を変える。<br>
+  $= -bx^2+(a-d)x+c-e \quad \leftarrow$ <span class="maru">2</span> 同じ文字を整理（同類項をまとめる）。</p>
+</div>
+
+<div class="example-box">
+  <h3>例題1.6</h3>
+  <p>$A=3x^2-x+2,\; B=2x^2-3x-4$ に関して、以下を求めよ。</p>
+  <p><strong>(I) $A+B$</strong></p>
+  <p class="formula">
+    $A+B = (3$<span class="wave-ul">$x^2$</span>$-$<span class="double-ul">$x$</span>$+$<span class="single-ul">$2$</span>$)+(2$<span class="wave-ul">$x^2$</span>$-3$<span class="double-ul">$x$</span>$-$<span class="single-ul">$4$</span>$)$<br>
+    $= 3x^2+2x^2-x-3x+2-4$<br>
+    $= (3+2)x^2+(-1-3)x+(2-4)$<br>
+    $= 5x^2-4x-2$
+  </p>
+  <p><strong>(II) $A-B$</strong></p>
+  <p class="formula">
+    $A-B = (3$<span class="wave-ul">$x^2$</span>$-$<span class="double-ul">$x$</span>$+$<span class="single-ul">$2$</span>$)-(2$<span class="wave-ul">$x^2$</span>$-3$<span class="double-ul">$x$</span>$-$<span class="single-ul">$4$</span>$)$<br>
+    $\qquad\qquad\qquad\qquad\qquad\qquad\quad \uparrow$ 符号を変える。<br>
+    $= 3x^2-x+2-2x^2+3x+4$<br>
+    $= (3-2)x^2+(-1+3)x+(2+4)$<br>
+    $= x^2+2x+6$
+  </p>
+</div>
+
+    </div>
+
+    <div class="page-nav-bottom">
+      <a href="1-1-4.html">← 1.1.4. 多項式の整理</a>
+      <a href="../index.html">Lecture 一覧へ</a>
+      <a href="1-1-6.html">1.1.6. 指数法則 →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a href="#">POLICY</a>
+    <small>&copy;2027 Takanobu Okachi</small>
+  </footer>
+
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

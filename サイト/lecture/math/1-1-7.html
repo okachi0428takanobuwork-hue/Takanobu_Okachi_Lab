@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1.1.7. 多項式の計算法則｜Lecture｜Takanobu Okachi Research Hub</title>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+  <header class="sub-header">
+    <button class="menu-btn" id="menuBtn" aria-label="メニューを開く">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="sub-header-title">
+      <a href="../../index.html">Takanobu Okachi Research Hub</a>
+    </div>
+    <nav class="drawer-menu" id="drawerMenu">
+      <a href="../../index.html">Home</a>
+      <a href="../../laboratory.html">Laboratory</a>
+      <a href="../../highschool/index.html">High School</a>
+      <a href="../../lecture/index.html">Lecture</a>
+      <a href="../../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title-bar">1.1.7. 多項式の計算法則</h1>
+    <div class="article-body">
+
+<p>以下の $3$ つの多項式の計算法則は公理として認める。</p>
+<ul>
+  <li>交換法則：$A+B=B+A,\quad AB=BA$</li>
+  <li>結合法則：$(A+B)+C=A+(B+C),\quad (AB)C=A(BC)$</li>
+  <li>分配法則：$A(B+C)=AB+AC,\quad (A+B)C=AC+BC$</li>
+</ul>
+<p>分配法則を用いて多項式を変形し、単項式の和だけの形にすることを<strong>多項式の展開</strong>という。</p>
+<p>※公理 $\cdots$ 証明をせずに真（正しい）と認めるもの。 ex）：ルールや規則等</p>
+
+<div class="formula" style="margin:14px 0;">
+  <svg width="260" height="58" viewBox="0 0 260 58" aria-label="a(b+c)=ab+ac 分配法則の図">
+    <path d="M 38 22 Q 58 6 78 22" fill="none" stroke="#2b55a8" stroke-width="1.5"/>
+    <path d="M 38 22 Q 74 2 110 22" fill="none" stroke="#2b55a8" stroke-width="1.5"/>
+    <text x="20" y="42" font-family="Georgia, serif" font-size="18" fill="#222">ex): a(b + c) = ab + ac</text>
+  </svg>
+</div>
+
+<div class="point-box">
+  <div class="point-box-title">Point</div>
+  <p style="margin-bottom:4px;">分配法則とは？ $\to$ 括弧の中にもれなく掛け合わせる。</p>
+  <p class="formula" style="margin-bottom:0;">$a(b+c) = ab + ac$</p>
+</div>
+
+<div class="example-box">
+  <h3>例題1.8</h3>
+  <p>$4x^2(x^2+2x+1)$ を展開せよ。</p>
+  <p class="formula">
+    $$\begin{aligned}
+    4x^2(x^2+2x+1) &= 4x^2 \cdot x^2 + 4x^2 \cdot 2x + 4x^2 \cdot 1 \\
+    &= 4x^4 + 8x^3 + 4x^2
+    \end{aligned}$$
+  </p>
+</div>
+
+<p>上記は単項式と多項式の積に関しての計算であったが、分配法則 $A(B+C)=AB+AC$ に関して、$A=ax+d,\; B=bx,\; C=c$ とするならば、$(a,b,c,d \in \mathbb{R})$：</p>
+<p class="formula">
+  $$\begin{aligned}
+  AB+AC &= (ax+d)bx + (ax+d)c \\
+  &= abx^2 + bdx + acx + cd \\
+  &= bx(ax+d) + c(ax+d) \\
+  &= (ax+d)(bx+c) = A(B+C)
+  \end{aligned}$$
+</p>
+<p>以上より、多項式と多項式の積の展開も同様に成立する。</p>
+
+<div class="point-box">
+  <div class="point-box-title">Point</div>
+  <p>（多項式）$\times$（多項式）の計算：括弧の中をもれなく掛け合わせる。</p>
+  <p class="formula">
+    $$\begin{aligned}
+    (ax+b)(cx+d) &= ax \cdot cx + ax \cdot d + b \cdot cx + b \cdot d \\
+    &= acx^2 + (ad+bc)x + bd \\
+    (a+b)^2 &= (a+b)(a+b) = a^2+2ab+b^2 \quad \text{（テクニック）} \\
+    (a-b)^2 &= (a-b)(a-b) = a^2-2ab+b^2 \quad \text{（テクニック）}
+    \end{aligned}$$
+  </p>
+</div>
+
+<div class="example-box">
+  <h3>例題1.9</h3>
+  <p>$(2x+1)(3x+4)$ を展開せよ。</p>
+  <p class="formula">
+    $$\begin{aligned}
+    (2x+1)(3x+4) &= 2x \cdot 3x + 2x \cdot 4 + 1 \cdot 3x + 1 \cdot 4 \\
+    &= 6x^2 + 8x + 3x + 4 \\
+    &= 6x^2 + 11x + 4
+    \end{aligned}$$
+  </p>
+</div>
+
+<div class="example-box">
+  <h3>例題1.10</h3>
+  <p>$(2x+3)^2$ を展開せよ。</p>
+  <p class="formula">
+    $(a+b)^2 = a^2+2ab+b^2$ を用いると、<br>
+    $$\begin{aligned}
+    (2x+3)^2 &= (2x)^2 + 2 \cdot 2x \cdot 3 + 3^2 \\
+    &= 4x^2 + 12x + 9
+    \end{aligned}$$
+  </p>
+</div>
+
+<div class="example-box">
+  <h3>例題1.11</h3>
+  <p>$(2x^2+3x+1)(4x^2+x+5)$ を展開せよ。</p>
+  <p class="formula">
+    $$\begin{aligned}
+    (2x^2+3x+1)(4x^2+x+5) &= 2x^2 \cdot 4x^2 + 2x^2 \cdot x + 2x^2 \cdot 5 + 3x \cdot 4x^2 + 3x \cdot x + 3x \cdot 5 + 1 \cdot 4x^2 + 1 \cdot x + 1 \cdot 5 \\
+    &= 8x^4 + 2x^3 + 10x^2 + 12x^3 + 3x^2 + 15x + 4x^2 + x + 5 \\
+    &= 8x^4 + (2+12)x^3 + (10+3+4)x^2 + (15+1)x + 5 \\
+    &= 8x^4 + 14x^3 + 17x^2 + 16x + 5
+    \end{aligned}$$
+  </p>
+</div>
+
+<p>また、多項式の組み合わせの中で、以下が得られる。</p>
+<p class="formula">
+  $$\begin{aligned}
+  (x+a)(x-a) &= x \cdot x + x \cdot (-a) + a \cdot x + a \cdot (-a) \\
+  &= x^2 - ax + ax - a^2 \\
+  &= x^2 - \underbrace{(a-a)}_{=0} x - a^2 \\
+  &= x^2 - a^2
+  \end{aligned}$$
+</p>
+<p>以上より多項式同士の積で符号だけ違う場合は、$(x+a)(x-a)=x^2-a^2$ のように、同じ括弧の中の最初の項の2乗から次の項の2乗の差より解を求めることが可能だ。</p>
+
+<div class="point-box">
+  <div class="point-box-title">Point</div>
+  <p><span class="dotted-red">符号</span>だけ違う場合、$2\text{乗}-2\text{乗}$</p>
+  <p class="formula" style="margin-bottom:0;">$$(a+b)(a-b) = a^2 - b^2$$</p>
+</div>
+
+<div class="example-box">
+  <h3>例題1.12</h3>
+  <p>$(12x+11)(12x-11)$ を展開せよ。</p>
+  <p class="formula">
+    テクニックを用いて、<br>
+    $$\begin{aligned}
+    (12x+11)(12x-11) &= 12^2 x^2 - 11^2 \\
+    &= 144x^2 - 121
+    \end{aligned}$$
+  </p>
+</div>
+
+    </div>
+
+    <div class="page-nav-bottom">
+      <a href="1-1-6.html">← 1.1.6. 指数法則</a>
+      <a href="../index.html">Lecture 一覧へ</a>
+      <span></span>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a href="#">POLICY</a>
+    <small>&copy;2027 Takanobu Okachi</small>
+  </footer>
+
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

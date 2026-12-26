@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1.1.2. 単項式｜Lecture｜Takanobu Okachi Research Hub</title>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+
+  <header class="sub-header">
+    <button class="menu-btn" id="menuBtn" aria-label="メニューを開く">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="sub-header-title">
+      <a href="../../index.html">Takanobu Okachi Research Hub</a>
+    </div>
+    <nav class="drawer-menu" id="drawerMenu">
+      <a href="../../index.html">Home</a>
+      <a href="../../laboratory.html">Laboratory</a>
+      <a href="../../highschool/index.html">High School</a>
+      <a href="../../lecture/index.html">Lecture</a>
+      <a href="../../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title-bar">1.1.2. 単項式</h1>
+    <div class="article-body">
+
+      <p>数やいくつかの文字を掛け合わせた式を単項式といい、着目した文字が掛け合わされている個数を単項式の<strong>次数</strong>といい、着目した文字以外の数や文字の部分を<strong>係数</strong>という。
+      </p>
+
+      <p>ex）：$a x^2 y \; (a \in \mathbb{C})$ について、</p>
+      <p class="formula">
+        係数：$a x^2 y$ より、係数は $a$ である。<br>
+        次数：$a x^2 y = axxy \quad \leftarrow$ 「文字の個数の合計」を確認するために、展開する。<br>
+        $\phantom{\text{次数：}}= a x^{\text{②}} y \quad \leftarrow$ かかっている文字の個数（次数）は、$x^2y = xxy$ より、3次。
+      </p>
+      <p>$\therefore$）：係数 $a$、次数 $3$ である。</p>
+
+      <div class="point-box">
+        <div class="point-box-title">Point</div>
+        <p>係数：数の大きさ<br>次数：文字の合計数</p>
+        <p style="margin-bottom:0;">ex）：$ax^2y$　※ $x, y$ に着目した場合<br>係数：$a$、次数：$3$</p>
+      </div>
+
+      <div class="example-box">
+        <h3>例題1.3</h3>
+        <p>式 $2x^3$ について、係数と次数を答えよ。</p>
+        <p>単項式 $2x^3$ は、</p>
+        <div class="formula">
+          $$\underset{\substack{\uparrow \\ \text{係数}}}{\boxed{2}} x^{\overset{\text{次数}}{\text{③}}}$$
+        </div>
+        <p>より、係数 $2$、次数 $3$</p>
+      </div>
+
+    </div>
+
+    <div class="page-nav-bottom">
+      <a href="1-1-1.html">← 1.1.1. 単項式・多項式</a>
+      <a href="../index.html">Lecture 一覧へ</a>
+      <a href="1-1-3.html">1.1.3. 多項式 →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a href="#">POLICY</a>
+    <small>&copy;2027 Takanobu Okachi</small>
+  </footer>
+
+  <script src="../../assets/js/main.js"></script>
+</body>
+
+</html>
