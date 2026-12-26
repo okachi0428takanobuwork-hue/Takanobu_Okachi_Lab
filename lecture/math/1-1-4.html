@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1.1.4. 多項式の整理｜Lecture｜Takanobu Okachi Research Hub</title>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+
+  <header class="sub-header">
+    <button class="menu-btn" id="menuBtn" aria-label="メニューを開く">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="sub-header-title">
+      <a href="../../index.html">Takanobu Okachi Research Hub</a>
+    </div>
+    <nav class="drawer-menu" id="drawerMenu">
+      <a href="../../index.html">Home</a>
+      <a href="../../laboratory.html">Laboratory</a>
+      <a href="../../highschool/index.html">High School</a>
+      <a href="../../lecture/index.html">Lecture</a>
+      <a href="../../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title-bar">1.1.4. 多項式の整理</h1>
+    <div class="article-body">
+
+      <p>多項式で着目した文字部分が同じである項を<strong>同類項</strong>といい、以下は、多項式の整理方法、同類項をまとめる仕組みである。</p>
+
+      <h3>(1) 多項式の整理方法</h3>
+      <p>(I) 同類項でまとめる。<br>(II) 1つの文字について、高い方から順に並べる（<strong>降べきの順</strong>
+        という）。<br>※次数の低い方から順に並べる（<strong>昇べきの順</strong>）。</p>
+
+      <h3>(2) 同類項をまとめる仕組み</h3>
+      <p>(I) $ma+na=(m+n)a \quad (m,n \in \mathbb{R})$<br>
+        証明）：$ma$：$a$ を $m$ 個足したもの、$na$：$a$ を $n$ 個足したもの。<br>
+        ゆえに、これらを全て足すと $a$ の合計は $(m+n)$ 個となる。<br>
+        $\therefore$）：$ma+na=(m+n)a$ は成立する。</p>
+
+      <p>(II) $ma-na=(m-n)a \quad (m,n \in \mathbb{R})$<br>
+        証明）：$m>n$ とすると、$m$ 個並んだ $a$ から $n$ 個分の $a$ の差を計算すると、手元に残る $a$ は $(m-n)$ 個になります。<br>
+        $\therefore$）：$ma-na=(m-n)a$ は成立する。</p>
+
+      <p>以上より、式(I)、(II)の利用を認める。</p>
+
+      <p>ex）：$-a-x^2+bx+x^3 \; (a,b \in \mathbb{R})$ に関して、$x$ について降べきの順に整理すると、</p>
+      <p class="formula">$$-a-x^2+bx+x^3 =
+        \underbrace{x^3}_{3\text{次}}-\underbrace{x^2}_{2\text{次}}+\underbrace{bx}_{1\text{次}}-\underbrace{a}_{0\text{次}}$$
+      </p>
+
+      <div class="point-box">
+        <div class="point-box-title">Point</div>
+        <p>降べきの順は、次数が高い順に並べる。</p>
+        <p class="formula" style="margin-bottom:0;">ex）：$-a-x^2+bx+x^3 =
+          \underbrace{x^3}_{3\text{次}}-\underbrace{x^2}_{2\text{次}}+\underbrace{bx}_{1\text{次}}-\underbrace{a}_{0\text{次}}$
+        </p>
+      </div>
+
+      <div class="example-box">
+        <h3>例題1.5</h3>
+        <p>$2x^2+4xy+y^2-3x+5y-6$ に関して、以下の問いに答えなさい。</p>
+        <p><strong>(I) $x$ に関して、降べきの順に整理せよ。</strong></p>
+        <p class="formula">
+          $2<span class="maru">$x$</span>^2+4<span class="maru">$x$</span>y+y^2-3<span class="maru">$x$</span>+5y-6$<br>
+          与式の $x$ について次数が高い順に並べなおすと、<br>
+          $= 2x^2+4xy-3x+y^2+5y-6$<br>
+          $= 2x^2+(4y-3)x+y^2+5y-6$
+        </p>
+        <p><strong>(II) $y$ に関して、降べきの順に整理せよ。</strong></p>
+        <p class="formula">
+          $2x^2+4x<span class="maru">$y$</span>+<span class="maru">$y$</span>^2-3x+5<span class="maru">$y$</span>-6$<br>
+          与式の $y$ について次数が高い順に並べなおすと、<br>
+          $= y^2+4xy+5y+2x^2-3x-6$<br>
+          $= y^2+(4x+5)y+2x^2-3x-6$
+        </p>
+      </div>
+
+    </div>
+
+    <div class="page-nav-bottom">
+      <a href="1-1-3.html">← 1.1.3. 多項式</a>
+      <a href="../index.html">Lecture 一覧へ</a>
+      <a href="1-1-5.html">1.1.5. 多項式の加減 →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a href="#">POLICY</a>
+    <small>&copy;2027 Takanobu Okachi</small>
+  </footer>
+
+  <script src="../../assets/js/main.js"></script>
+</body>
+
+</html>
